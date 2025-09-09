@@ -1,0 +1,9 @@
+name: cafenix_app
+
+packages:
+  - packages/*
+  - apps/*
+
+scripts:
+  analyze:
+    exec: dart analyze .
